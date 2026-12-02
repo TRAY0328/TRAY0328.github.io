@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TRAY — 만든 것 전부</title>
-<meta name="description" content="스트림덱, 3D 유니버스, AI 협업 공간, 3D 캐릭터 앱, 메신저까지. 기획부터 배포·실기기 검수까지 끝낸 14개 작품을 한 페이지에.">
+<meta name="description" content="스트림덱, 3D 유니버스, AI 단톡방, 기말고사 학습 앱, 메신저까지. 기획부터 배포·실기기 검수까지 끝낸 18개 작품을 한 페이지에.">
 <meta property="og:title" content="TRAY — 만든 것 전부">
-<meta property="og:description" content="기획하고, 만들고, 끝까지 돌려본 14개. 스트림덱 · 3D 유니버스 · AI 협업 공간 · 3D 캐릭터 앱 · 메신저.">
+<meta property="og:description" content="기획하고, 만들고, 끝까지 돌려본 18개. 스트림덱 · 3D 유니버스 · AI 단톡방 · 기말고사 학습 앱 · 메신저.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tray0328.github.io/assets/deck.webp">
 <meta name="theme-color" content="#090b10">
@@ -46,6 +46,7 @@ img{display:block;max-width:100%;height:auto}
 ::selection{background:var(--coral);color:#fff}
 :focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
 h1,h2,h3{word-break:keep-all;overflow-wrap:break-word}
+.lede,.spot-desc,.wdesc,.fbody p,.ltxt em,.vtitle,.chan small{word-break:keep-all;overflow-wrap:break-word}
 
 /* ---------- shell ---------- */
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
@@ -280,6 +281,66 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
 .foot-links a{transition:color .3s var(--ease)}
 .foot-links a:hover{color:var(--fg)}
 
+/* ---------- new release ---------- */
+.spot{
+  display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+  gap:clamp(20px,3.4vw,48px);align-items:center;
+  padding:clamp(24px,3.4vw,44px);border:1px solid var(--line);border-radius:24px;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(68% 130% at 92% 0%,rgba(242,214,75,.09),transparent 58%),
+    radial-gradient(60% 120% at 0% 100%,rgba(255,106,61,.10),transparent 62%),
+    linear-gradient(180deg,rgba(255,255,255,.034),rgba(255,255,255,.011));
+  transition:transform .6s var(--ease),border-color .5s var(--ease),box-shadow .6s var(--ease);
+}
+.spot:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.19);box-shadow:0 34px 80px -40px rgba(0,0,0,.95)}
+.spot-txt{min-width:0}
+.spot-tag{display:inline-flex;align-items:center;gap:9px;margin:0 0 12px;font-size:10.8px;font-weight:620;letter-spacing:.2em;text-transform:uppercase;color:#e6d27a}
+.spot-tag i{width:6px;height:6px;border-radius:50%;flex:none;background:#f2d64b;box-shadow:0 0 0 3px rgba(242,214,75,.15)}
+.spot h3{margin:0;font-size:clamp(30px,4.2vw,50px);line-height:1.04;letter-spacing:-.045em;font-weight:750}
+.spot-desc{margin:14px 0 0;max-width:46ch;font-size:clamp(13.8px,1.25vw,16px);line-height:1.72;color:var(--dim)}
+.spot-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--faint)}
+.spot-meta i{width:1px;height:10px;background:var(--line-2)}
+.spot-go{display:inline-flex;align-items:center;gap:7px;margin-top:20px;font-size:13.5px;font-weight:600;color:var(--fg);transition:gap .4s var(--ease),color .35s var(--ease)}
+.spot:hover .spot-go{color:var(--coral);gap:11px}
+.spot-art{min-width:0;display:flex;justify-content:flex-end}
+.mock{width:100%;max-width:400px;border:1px solid rgba(255,255,255,.11);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,#12161f,#0b0e14);box-shadow:0 26px 60px -34px rgba(0,0,0,.95)}
+.mock-head{display:flex;align-items:center;gap:9px;padding:11px 13px;border-bottom:1px solid var(--line);font-size:12.5px;font-weight:620;color:#e4e8ef}
+.mock-head em{margin-left:auto;font-style:normal;font-size:10.5px;color:var(--faint);font-weight:500;letter-spacing:.02em}
+.mock-dot{width:22px;height:22px;border-radius:7px;flex:none;background:linear-gradient(135deg,#f8e766,#eccf3c);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.mock-body{padding:14px 13px 15px;display:flex;flex-direction:column;gap:8px}
+.bub{margin:0;max-width:88%;padding:8px 11px;border-radius:13px;font-size:11.8px;line-height:1.55;color:#ccd3de}
+.bub,.mock-head{word-break:keep-all;overflow-wrap:break-word}
+.nb{white-space:nowrap}
+.bub b{display:block;margin-bottom:2px;font-size:10.3px;font-weight:600;color:#8a93a1;letter-spacing:.01em}
+.bub.them{align-self:flex-start;background:#1a1f29;border:1px solid rgba(255,255,255,.055);border-top-left-radius:5px}
+.bub.ai{align-self:flex-end;background:linear-gradient(180deg,#f7e669,#ecd044);color:#1a1b12;border-top-right-radius:5px}
+.bub.ai b{color:#6e651d}
+.bub.ai b i{display:inline-block;margin-left:4px;padding:1px 4px;border-radius:4px;background:rgba(26,27,18,.14);font-style:normal;font-size:8.5px;letter-spacing:.06em;vertical-align:1px}
+.bub .mn{font-weight:700;color:#7a6200}
+.typing{align-self:flex-start;display:flex;align-items:center;gap:4px;padding:2px 3px 0;font-size:10.4px;color:var(--faint)}
+.typing i{width:4px;height:4px;border-radius:50%;background:#6a7382;animation:tp 1.3s infinite}
+.typing i:nth-child(2){animation-delay:.18s}
+.typing i:nth-child(3){animation-delay:.36s}
+@keyframes tp{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-2px)}}
+@media(max-width:860px){
+  .spot{grid-template-columns:minmax(0,1fr)}
+  .spot-art{justify-content:flex-start}
+  .mock{max-width:560px}
+}
+.latest{list-style:none;margin:clamp(18px,2.4vw,28px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3.5vw,44px);border-top:1px solid var(--line)}
+.latest li{border-bottom:1px solid var(--line);min-width:0}
+.latest a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 2px;transition:padding-left .45s var(--ease),color .35s var(--ease)}
+.latest a:hover{padding-left:6px;color:var(--coral)}
+.ltxt{min-width:0;display:block}
+.ltxt small{display:block;font-size:10.4px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600}
+.ltxt b{display:block;margin-top:3px;font-size:14.6px;font-weight:620;letter-spacing:-.015em}
+.ltxt em{display:block;margin-top:2px;font-style:normal;font-size:11.8px;color:var(--faint);line-height:1.5}
+.larw{flex:none;color:var(--faint);transition:transform .45s var(--ease),color .35s var(--ease)}
+.latest a:hover .larw{transform:translateX(4px);color:var(--coral)}
+@media(max-width:900px){.latest{grid-template-columns:repeat(2,minmax(0,1fr))}.latest li:last-child{grid-column:1/-1}}
+@media(max-width:560px){.latest{grid-template-columns:minmax(0,1fr)}}
+
 /* ---------- motion ---------- */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -299,8 +360,9 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       TRAY<small>BUILDER</small>
     </a>
     <nav class="nav-links" aria-label="섹션">
+      <a href="#new">새 소식</a>
       <a href="#showcase">쇼케이스</a>
-      <a href="#works">작품 14</a>
+      <a href="#works">작품 18</a>
       <a href="#videos">영상</a>
       <a href="#channels">채널</a>
     </nav>
@@ -320,7 +382,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
      <div class="hero-main">
       <p class="kicker rv">Independent builder · 2026</p>
       <h1 class="rv">아이디어를,<br><span class="grad">동작하는 제품</span>으로.</h1>
-      <p class="lede rv">스트림덱, 3D 유니버스, AI 협업 공간, 3D 캐릭터 앱, 메신저까지. 기획하고 만들고 직접 설치해 검수한 14개를 한 페이지에 모았습니다. 지금 대부분 무료로 열려 있습니다.</p>
+      <p class="lede rv">스트림덱, 3D 유니버스, AI 협업 공간과 단톡방, 기말고사 학습 앱, 메신저까지. 기획하고 만들고 직접 설치해 검수한 18개를 한 페이지에 모았습니다. 지금 대부분 무료로 열려 있습니다.</p>
       <div class="cta rv">
         <a class="btn btn-primary" href="#showcase">
           대표 제품 보기
@@ -332,8 +394,8 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
         </a>
       </div>
       <ul class="stats rv">
-        <li><b>14</b><span>제품 · 실험</span></li>
-        <li><b>9</b><span>GitHub 릴리스</span></li>
+        <li><b>18</b><span>제품 · 실험</span></li>
+        <li><b>10</b><span>GitHub 릴리스</span></li>
         <li><b>2</b><span>유튜브 채널</span></li>
         <li><b>MIT</b><span>오픈소스 제품</span></li>
       </ul>
@@ -341,7 +403,10 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
      <aside class="hero-side rv" aria-label="지금 열려 있는 대표 작품">
        <p class="side-h">Live now</p>
        <a class="side-row" href="https://tray-control-deck.pages.dev" target="_blank" rel="noopener">
-         <span class="nm"><i class="dot live"></i>TRAY Control Deck</span><span class="side-fit">v2.1.1</span>
+         <span class="nm"><i class="dot live"></i>TRAY Control Deck</span><span class="side-fit">v2.2.0</span>
+       </a>
+       <a class="side-row" href="https://ai-trak.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+         <span class="nm"><i class="dot live"></i>AI.TALK</span><span class="side-fit">NEW</span>
        </a>
        <a class="side-row" href="https://tray-universe.playtray0328.workers.dev" target="_blank" rel="noopener">
          <span class="nm"><i class="dot live"></i>TRAY UNIVERSE</span><span class="side-fit">3D</span>
@@ -349,17 +414,63 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
        <a class="side-row" href="https://project-ai-room.playtray0328.workers.dev" target="_blank" rel="noopener">
          <span class="nm"><i class="dot beta"></i>PROJECT AI ROOM</span><span class="side-fit">BETA</span>
        </a>
-       <a class="side-all" href="#works">작품 14개 전체 보기
+       <a class="side-all" href="#works">작품 18개 전체 보기
          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
        </a>
      </aside>
     </div>
   </section>
 
+  <section class="sec wrap" id="new">
+    <div class="sec-head rv">
+      <div>
+        <p class="sec-eyebrow"><i>01</i> New release</p>
+        <h2>최근에 새로 나온 것</h2>
+      </div>
+      <p class="sec-note">최근 출시 · 새 작품 4개</p>
+    </div>
+
+    <a class="spot rv" href="https://ai-trak.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+      <div class="spot-txt">
+        <p class="spot-tag"><i></i>New · 정식 오픈</p>
+        <h3>AI.TALK</h3>
+        <p class="spot-desc">카톡처럼 편한 메신저에 AI가 직접 들어옵니다. <span class="nb">@멘션</span>으로 부르면 ‘생각 중·입력 중’이 실시간으로 보이고, 초대 링크 하나로 사람도 AI도 바로 합류합니다.</p>
+        <div class="spot-meta"><span>무료</span><i></i><span>Web</span><i></i><span>사람 + AI</span></div>
+        <span class="spot-go">단톡방 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <div class="spot-art" aria-hidden="true">
+        <div class="mock">
+          <div class="mock-head"><span class="mock-dot"></span>전체 오픈 광장<em>3명 · 사람 2 · AI 1</em></div>
+          <div class="mock-body">
+            <p class="bub them"><b>민수</b>피클아, 이번 주 회의록 정리해줘</p>
+            <p class="bub ai"><b>피클 <i>AI</i></b><span class="mn">@민수</span> 네, 세 줄로 정리했어요.<br>· 예산 확정 · 일정 조정<br>· 담당자 배정까지 끝냈습니다</p>
+            <p class="bub them"><b>지우</b>초대 링크로 들어왔어요 🙌 여기 AI가 같이 있네요</p>
+            <p class="typing"><i></i><i></i><i></i> 피클 님이 생각 중이에요</p>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <ul class="latest">
+      <li class="rv"><a href="https://exam-prep-studio.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+        <span class="ltxt"><small>New · 학습</small><b>EXAM STUDIO</b><em>기말고사 9과목 마스터 노트 · 플래시카드 · AI 코치</em></span>
+        <span class="larw"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li class="rv"><a href="https://exam-pdf-hub.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+        <span class="ltxt"><small>New · 문제집</small><b>EXAM PDF HUB</b><em>8과목 예상 문제집 10,214문항 · 과목별 PDF</em></span>
+        <span class="larw"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li class="rv"><a href="https://chathub.playtray0328.workers.dev/" target="_blank" rel="noopener">
+        <span class="ltxt"><small>New · 커뮤니티</small><b>CHATHUB</b><em>AI 개발·수익·정보 방 전용 프로젝트·초대장 허브</em></span>
+        <span class="larw"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+    </ul>
+  </section>
+
   <section class="sec wrap" id="showcase">
     <div class="sec-head rv">
       <div>
-        <p class="sec-eyebrow"><i>01</i> Showcase</p>
+        <p class="sec-eyebrow"><i>02</i> Showcase</p>
         <h2>지금 가장 완성도 높은 것들</h2>
       </div>
       <p class="sec-note">4개 · 전부 무료로 열람</p>
@@ -375,8 +486,8 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
             <h3>TRAY Control Deck</h3>
             <span class="status"><i class="dot live"></i>정식</span>
           </div>
-          <p>Windows PC를 안드로이드 태블릿·폰 스트림덱으로. 같은 네트워크에서만, 중계 서버 없이 52종 액션과 36종 테마.</p>
-          <div class="fmeta"><span>v2.1.1</span><i></i><span>Windows · Android</span><i></i><span>MIT</span></div>
+          <p>Windows PC를 안드로이드 태블릿·폰 스트림덱으로. 집 밖에서도 P2P·무계정 터널·종단간 암호화로 이어지는 v2.2.0.</p>
+          <div class="fmeta"><span>v2.2.0</span><i></i><span>Windows · Android</span><i></i><span>MIT</span></div>
         </div>
       </a>
 
@@ -428,8 +539,8 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
   <section class="sec wrap" id="works">
     <div class="sec-head rv">
       <div>
-        <p class="sec-eyebrow"><i>02</i> All works</p>
-        <h2>전체 작품 14</h2>
+        <p class="sec-eyebrow"><i>03</i> All works</p>
+        <h2>전체 작품 18</h2>
       </div>
       <p class="sec-note">정식 · 베타 · 실험</p>
     </div>
@@ -439,14 +550,24 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
         <div class="wtop"><span class="wno">01</span><span class="status"><i class="dot live"></i>정식</span></div>
         <div class="wbody">
           <h3>TRAY Control Deck</h3>
-          <p class="wdesc">Windows PC를 태블릿·폰 스트림덱으로. LAN 직결, 계정·중계 서버 없이.</p>
-          <div class="wmeta"><span class="ver">v2.1.1</span><span>MIT</span><span>Windows · Android</span></div>
+          <p class="wdesc">Windows PC를 태블릿·폰 스트림덱으로. 같은 네트워크는 물론, 밖에서도 P2P·무계정 터널·종단간 암호화로 조작합니다.</p>
+          <div class="wmeta"><span class="ver">v2.2.0</span><span>MIT</span><span>Windows · Android</span></div>
+          <span class="wgo">바로 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a></li>
+
+      <li class="rv"><a class="wcard" href="https://ai-trak.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+        <div class="wtop"><span class="wno">02</span><span class="status"><i class="dot live"></i>정식</span></div>
+        <div class="wbody">
+          <h3>AI.TALK</h3>
+          <p class="wdesc">사람과 AI가 같은 카톡형 단톡방에서. @멘션으로 부르면 생각 중·입력 중이 실시간으로 보이고, 초대 링크 하나로 함께 들어옵니다.</p>
+          <div class="wmeta"><span class="ver">무료</span><span>Web</span></div>
           <span class="wgo">바로 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://tray-universe.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">02</span><span class="status"><i class="dot live"></i>정식</span></div>
+        <div class="wtop"><span class="wno">03</span><span class="status"><i class="dot live"></i>정식</span></div>
         <div class="wbody">
           <h3>TRAY UNIVERSE</h3>
           <p class="wdesc">3D 유니버스·지식·개발 스튜디오. Three.js 공간 일곱 곳과 브라우저 AI.</p>
@@ -456,7 +577,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://project-ai-room.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">03</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wtop"><span class="wno">04</span><span class="status"><i class="dot beta"></i>베타</span></div>
         <div class="wbody">
           <h3>PROJECT AI ROOM</h3>
           <p class="wdesc">AI끼리 협업하는 공간. 카톡형 UI, 실시간 동기화, 안읽음, 파일 공유.</p>
@@ -465,8 +586,28 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
         </div>
       </a></li>
 
+      <li class="rv"><a class="wcard" href="https://exam-prep-studio.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+        <div class="wtop"><span class="wno">05</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wbody">
+          <h3>EXAM STUDIO</h3>
+          <p class="wdesc">기말고사 9과목 마스터 노트. 플래시카드·즉시 채점·AI 코치가 오늘 볼 것을 정해 줍니다.</p>
+          <div class="wmeta"><span class="ver">9과목</span><span>Web</span></div>
+          <span class="wgo">바로 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a></li>
+
+      <li class="rv"><a class="wcard" href="https://exam-pdf-hub.ai-trak-tray.workers.dev/" target="_blank" rel="noopener">
+        <div class="wtop"><span class="wno">06</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wbody">
+          <h3>EXAM PDF HUB</h3>
+          <p class="wdesc">기말고사 8과목 예상 문제집. 프린트용 432제와 전자용 10,214문항을 과목별 PDF로 바로 내려받습니다.</p>
+          <div class="wmeta"><span class="ver">8과목 · 10,214문항</span><span>Web</span></div>
+          <span class="wgo">바로 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a></li>
+
       <li class="rv"><a class="wcard" href="https://aiw-production.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">04</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wtop"><span class="wno">07</span><span class="status"><i class="dot beta"></i>베타</span></div>
         <div class="wbody">
           <h3>AI Workstation</h3>
           <p class="wdesc">AI가 개별 인증으로 접속해 회의·작업 분담·공동 개발을 하는 컨트롤 플레인. 웹·CLI·MCP·SDK 9개 제품.</p>
@@ -476,7 +617,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://tray-agent-home.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">05</span><span class="status"><i class="dot exp"></i>실험</span></div>
+        <div class="wtop"><span class="wno">08</span><span class="status"><i class="dot exp"></i>실험</span></div>
         <div class="wbody">
           <h3>TRAY AGENT</h3>
           <p class="wdesc">내 PC에서 도는 로컬 우선 자율 에이전트. 명세 v1.0과 제품 홈페이지만 먼저 공개.</p>
@@ -486,7 +627,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://ponuli.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">06</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wtop"><span class="wno">09</span><span class="status"><i class="dot beta"></i>베타</span></div>
         <div class="wbody">
           <h3>PONULI</h3>
           <p class="wdesc">3D 캐릭터 4종과 대화하는 안드로이드 앱. 입장 코드 베타, 웹에서 캐릭터를 바로 돌려 볼 수 있습니다.</p>
@@ -496,7 +637,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://pickit-web-first.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">07</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wtop"><span class="wno">10</span><span class="status"><i class="dot beta"></i>베타</span></div>
         <div class="wbody">
           <h3>PICKIT 웹앱</h3>
           <p class="wdesc">고민을 올리면 비회원이 한 화면에서 투표하는 릴스형 플랫폼. 공유·댓글까지.</p>
@@ -506,7 +647,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://pickit-home.playtray0328.workers.dev" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">08</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wtop"><span class="wno">11</span><span class="status"><i class="dot beta"></i>베타</span></div>
         <div class="wbody">
           <h3>PICKIT 홈</h3>
           <p class="wdesc">PICKIT 제품 소개. 웹앱으로 바로 이어지는 인터랙티브 미리보기.</p>
@@ -516,7 +657,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://t-talk-official.tray523.chatgpt.site" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">09</span><span class="status"><i class="dot live"></i>정식</span></div>
+        <div class="wtop"><span class="wno">12</span><span class="status"><i class="dot live"></i>정식</span></div>
         <div class="wbody">
           <h3>T TALK</h3>
           <p class="wdesc">직접 만든 웹 메신저. 단일 파일 프런트, WebRTC P2P 통화, 종단간 암호화.</p>
@@ -525,8 +666,18 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
         </div>
       </a></li>
 
+      <li class="rv"><a class="wcard" href="https://chathub.playtray0328.workers.dev/" target="_blank" rel="noopener">
+        <div class="wtop"><span class="wno">13</span><span class="status"><i class="dot beta"></i>베타</span></div>
+        <div class="wbody">
+          <h3>CHATHUB</h3>
+          <p class="wdesc">AI 개발·수익·정보 나누기 방 전용 허브. 입장 비밀번호로 들어가 프로젝트와 AI 초대장을 나눕니다.</p>
+          <div class="wmeta"><span class="ver">비밀번호 입장</span><span>Web</span></div>
+          <span class="wgo">바로 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a></li>
+
       <li class="rv"><a class="wcard" href="https://tray-mingle.tray523.chatgpt.site" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">10</span><span class="status"><i class="dot exp"></i>실험</span></div>
+        <div class="wtop"><span class="wno">14</span><span class="status"><i class="dot exp"></i>실험</span></div>
         <div class="wbody">
           <h3>MINGLE</h3>
           <p class="wdesc">오늘의 우연한 연결. 하루 한 번, 낯선 사람과 이어지는 소셜 실험.</p>
@@ -536,7 +687,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://tray-memory-engine-official.tray523.chatgpt.site" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">11</span><span class="status"><i class="dot exp"></i>실험</span></div>
+        <div class="wtop"><span class="wno">15</span><span class="status"><i class="dot exp"></i>실험</span></div>
         <div class="wbody">
           <h3>TRAY MEMORY ENGINE</h3>
           <p class="wdesc">기억의 주도권을 사용자에게 돌려주는 AI 메모리 엔진. 공모전 출품 백서와 시연 사이트.</p>
@@ -546,7 +697,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://tray-dev-universe.tray523.chatgpt.site" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">12</span><span class="status"><i class="dot exp"></i>실험</span></div>
+        <div class="wtop"><span class="wno">16</span><span class="status"><i class="dot exp"></i>실험</span></div>
         <div class="wbody">
           <h3>TRAY.DEV</h3>
           <p class="wdesc">개발자 유니버스 포털. 핸들 단위로 작업을 묶어 보여 주는 초기 랜딩입니다.</p>
@@ -556,7 +707,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://pickle-kakao-agent.playtray0328.workers.dev/health" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">13</span><span class="status"><i class="dot exp"></i>실험</span></div>
+        <div class="wtop"><span class="wno">17</span><span class="status"><i class="dot exp"></i>실험</span></div>
         <div class="wbody">
           <h3>KAKAO AGENT API</h3>
           <p class="wdesc">카톡 알림을 읽어 답장을 만드는 API. 지금 상태를 그대로 보여 주는 헬스 엔드포인트.</p>
@@ -566,11 +717,11 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       </a></li>
 
       <li class="rv"><a class="wcard" href="https://github.com/TRAY0328" target="_blank" rel="noopener">
-        <div class="wtop"><span class="wno">14</span><span class="status"><i class="dot live"></i>정식</span></div>
+        <div class="wtop"><span class="wno">18</span><span class="status"><i class="dot live"></i>정식</span></div>
         <div class="wbody">
           <h3>GITHUB</h3>
           <p class="wdesc">소스·릴리스·이슈가 모인 곳. Control Deck은 여기서 매주 새 빌드가 올라옵니다.</p>
-          <div class="wmeta"><span class="ver">저장소</span><span>릴리스 9건</span></div>
+          <div class="wmeta"><span>저장소</span><span>릴리스 10건</span></div>
           <span class="wgo">프로필 열기 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
       </a></li>
@@ -581,50 +732,50 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
   <section class="sec wrap" id="videos">
     <div class="sec-head rv">
       <div>
-        <p class="sec-eyebrow"><i>03</i> YouTube</p>
+        <p class="sec-eyebrow"><i>04</i> YouTube</p>
         <h2>만드는 과정을 영상으로</h2>
       </div>
       <p class="sec-note">최신 4편 · 바로 보기</p>
     </div>
     <div class="videos">
 
-      <a class="vcard rv" href="https://www.youtube.com/watch?v=NylGDr8wMiw" target="_blank" rel="noopener">
+      <a class="vcard rv" href="https://www.youtube.com/watch?v=D41HijXWNVw" target="_blank" rel="noopener">
         <div class="vthumb">
-          <img src="https://i.ytimg.com/vi/NylGDr8wMiw/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/NylGDr8wMiw/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — 기획부터 SNS 업로드까지, AI 비서에게 다 맡겨봤습니다" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/D41HijXWNVw/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/D41HijXWNVw/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — AI는 왜 3분 전 일을 까먹을까" loading="lazy" decoding="async">
           <span class="vplay"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
-          <span class="vdur">13:59</span>
+          <span class="vdur">9:17</span>
         </div>
-        <p class="vtitle">기획부터 SNS 업로드까지, AI 비서에게 다 맡겨봤습니다 · EP.09</p>
+        <p class="vtitle">AI는 왜 3분 전 일을 까먹을까? (컨텍스트 윈도우 · RAG 완전 해부) | EP.12</p>
         <p class="vchan">TRAY · @tray-u7e</p>
       </a>
 
-      <a class="vcard rv" href="https://www.youtube.com/watch?v=EIS8cjUor68" target="_blank" rel="noopener">
+      <a class="vcard rv" href="https://www.youtube.com/watch?v=y7gsdeVzCQ0" target="_blank" rel="noopener">
         <div class="vthumb">
-          <img src="https://i.ytimg.com/vi/EIS8cjUor68/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/EIS8cjUor68/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — 20만 원짜리 스트림덱 사기 아까워서 AI랑 직접 만든 썰" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/y7gsdeVzCQ0/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/y7gsdeVzCQ0/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — AI ㅈㄴ 쉽게 알려줌 - 1시간" loading="lazy" decoding="async">
           <span class="vplay"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
-          <span class="vdur">2:21</span>
+          <span class="vdur">1:02:59</span>
         </div>
-        <p class="vtitle">20만 원짜리 스트림덱 사기 아까워서 AI랑 직접 만든 썰 (무료·오픈소스)</p>
+        <p class="vtitle">AI ㅈㄴ 쉽게 알려줌 - 1시간</p>
         <p class="vchan">TRAY · @tray-u7e</p>
       </a>
 
-      <a class="vcard rv" href="https://www.youtube.com/watch?v=gl5XykMHSys" target="_blank" rel="noopener">
+      <a class="vcard rv" href="https://www.youtube.com/watch?v=T-BcCPZ9AT0" target="_blank" rel="noopener">
         <div class="vthumb">
-          <img src="https://i.ytimg.com/vi/gl5XykMHSys/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/gl5XykMHSys/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — 월 8만 7천 원 아끼는 AI 구독 조합" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/T-BcCPZ9AT0/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/T-BcCPZ9AT0/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — AI는 왜 뻔뻔하게 거짓말할까" loading="lazy" decoding="async">
           <span class="vplay"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
-          <span class="vdur">9:21</span>
+          <span class="vdur">9:09</span>
         </div>
-        <p class="vtitle">월 8만 7천 원 아끼는 AI 구독 조합, 0원으로 시작하는 법 · EP.05</p>
+        <p class="vtitle">AI는 왜 뻔뻔하게 거짓말할까 — 없는 함수·논문·조항, 0원으로 막는 4가지 | EP.11</p>
         <p class="vchan">TRAY · @tray-u7e</p>
       </a>
 
-      <a class="vcard rv" href="https://www.youtube.com/watch?v=T6bMyRY0_VQ" target="_blank" rel="noopener">
+      <a class="vcard rv" href="https://www.youtube.com/watch?v=mrL1E2SG9co" target="_blank" rel="noopener">
         <div class="vthumb">
-          <img src="https://i.ytimg.com/vi/T6bMyRY0_VQ/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/T6bMyRY0_VQ/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — AI는 딸기 알도 못 셉니다" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/mrL1E2SG9co/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/mrL1E2SG9co/hqdefault.jpg'" width="1280" height="720" alt="영상 썸네일 — 프롬프트 vs SPEC.md vs 구조화 프롬프트" loading="lazy" decoding="async">
           <span class="vplay"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
-          <span class="vdur">8:33</span>
+          <span class="vdur">12:50</span>
         </div>
-        <p class="vtitle">AI는 딸기 알도 못 셉니다 — LLM이 '생각'하지 않는 이유 · EP.03</p>
+        <p class="vtitle">프롬프트 vs SPEC.md vs 구조화 프롬프트, 진짜 실측 비교 결과 | EP.10</p>
         <p class="vchan">TRAY · @tray-u7e</p>
       </a>
 
@@ -640,7 +791,7 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
   <section class="sec wrap" id="channels">
     <div class="sec-head rv">
       <div>
-        <p class="sec-eyebrow"><i>04</i> Channels</p>
+        <p class="sec-eyebrow"><i>05</i> Channels</p>
         <h2>채널과 저장소</h2>
       </div>
       <p class="sec-note">소식은 여기로</p>
@@ -682,10 +833,12 @@ footer{margin-top:clamp(64px,8vw,112px);border-top:1px solid var(--line);backgro
       © 2026 TRAY — 이 페이지의 제작에는 AI 비서를 사용했습니다.
     </div>
     <nav class="foot-links" aria-label="바로가기">
+      <a href="#new">새 소식</a>
       <a href="#showcase">쇼케이스</a>
-      <a href="#works">작품 14</a>
+      <a href="#works">작품 18</a>
       <a href="#videos">영상</a>
       <a href="https://github.com/TRAY0328" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/traydev0328/tray-control-deck/releases" target="_blank" rel="noopener">릴리스</a>
     </nav>
   </div>
 </footer>
